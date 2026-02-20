@@ -32,7 +32,7 @@ using nlohmann::json;
 // Config constants
 // =========================================
 
-static const char *WS90_URL          = "http://172.17.0.1:7890";
+static const char *WS90_URL          = "http://ws90:7890";
 static const int   POLL_INTERVAL_SEC = 10;
 static const size_t MAX_BODY_SIZE    = 8192;
 
